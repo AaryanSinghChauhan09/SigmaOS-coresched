@@ -1,4 +1,4 @@
-# AGENTS.md — coresched
+# AGENTS.md — SigmaOS-coresched
 
 ## Build & Test
 
