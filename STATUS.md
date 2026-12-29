@@ -1,4 +1,4 @@
-# STATUS — SigmaOS-SigmaOS-coresched
+# STATUS — SigmaOS-coresched
 
 - **Status**: Implemented (Beta)
 - **Upstream**: util-linux 2.41.3 `schedutils/coresched.c` port

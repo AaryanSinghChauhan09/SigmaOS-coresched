@@ -1,4 +1,4 @@
-# SigmaOS-SigmaOS-coresched
+# SigmaOS-coresched
 
 Manage core scheduling cookies for tasks — a faithful Rust port of
 util-linux 2.41.3 `coresched(1)`.
