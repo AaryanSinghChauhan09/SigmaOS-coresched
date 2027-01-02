@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [coresched_Wiki](coresched_Wiki.md) — SigmaOS-coresched Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-coresched — Development Plan
 
 ## Fleet
 
